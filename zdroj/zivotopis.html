@@ -64,7 +64,7 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
       <div class="item-h">RuvNet Brain – code contributor</div>
       <div class="item-sub">Báza pre Claude Code · <a href="https://github.com/stuinfla/ruvnet-brain/blob/main/CONTRIBUTORS.md">github.com/stuinfla/ruvnet-brain</a></div>
       <ul>
-        <li>•&nbsp;&nbsp;Rozbehal som ho v izolovanom Linux kontajneri pre svoje agentické prostredie a opravil dve chyby v načítaní modelov: visenie bez siete (z nekonečného čakania na 710 ms) a deadlock pri poškodenej cache (27 z 28 vlákien, /proc) s regresným testom. Nahlásil som aj medzeru v oprave onnxruntime-node pri fallbacku na WASM (issues #27, #29, #31–#33).</li>
+        <li>•&nbsp;&nbsp;Rozbehal som ho v izolovanom Linux kontajneri pre svoje agentické prostredie a opravil chyby v načítaní modelov: z visenia bez siete na 710 ms a samooprava poškodeného ONNX modelu, na ktorom záložný režim onnxruntime cez WASM zamrzol proces, s regresným testom (issues #27, #29).</li>
       </ul>
     </div>
     <div class="item">
