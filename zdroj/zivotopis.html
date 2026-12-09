@@ -12,7 +12,7 @@ h1 { font-family: "Bitter", serif; font-size: 30pt; font-weight: 700; letter-spa
 .role { font-size: 11.5pt; font-weight: 600; margin: 2.5mm 0 3mm; color: #333; }
 .contact { font-size: 9.4pt; line-height: 1.7; }
 .contact b { font-weight: 600; }
-.photo { width: 56mm; height: 42mm; object-fit: cover; border-radius: 2px; flex-shrink: 0; }
+.photo { width: 66mm; height: 48mm; object-fit: cover; border-radius: 2px; flex-shrink: 0; }
 .profile { font-size: 9.8pt; margin-top: 3mm; color: #333; }
 .cols { display: flex; gap: 8mm; }
 .main { flex: 1.5; }
@@ -64,8 +64,8 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
       <div class="item-h">RuvNet Brain – code contributor</div>
       <div class="item-sub">Báza pre Claude Code · <a href="https://github.com/stuinfla/ruvnet-brain/blob/main/CONTRIBUTORS.md">github.com/stuinfla/ruvnet-brain</a></div>
       <ul>
-        <li>•&nbsp;&nbsp;Jeden z troch code contributors. Vystopoval som deadlock pri poškodenej cache (27 z 28 vlákien zaseknutých, analýza cez /proc), navrhol samoopravu a napísal regresný test.</li>
-        <li>•&nbsp;&nbsp;Odhalil som medzeru v oprave onnxruntime-node (fallback na WASM) a vo vyhľadávaní search_ruvnet.</li>
+        <li>•&nbsp;&nbsp;Rozbehal som ho v Linux kontajneri pre svoje agentické prostredie. Pritom som vystopoval deadlock pri poškodenej cache (27 z 28 vlákien zaseknutých, analýza cez /proc), navrhol samoopravu a napísal regresný test.</li>
+        <li>•&nbsp;&nbsp;Zistil som, že oprava v onnxruntime-node nepokrývala fallback z natívnej verzie na WASM, a našiel medzery vo vyhľadávaní search_ruvnet.</li>
       </ul>
     </div>
     <div class="item">
@@ -74,7 +74,7 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
         <li>•&nbsp;&nbsp;<b>GEMOR Fashion s.r.o.</b> (pracovné odevy GORE-TEX) – zámerne komplexný e-shop: Medusa backend, Redis, CMS a integrácia na vlastné ERP firmy. Celé prostredie nasadené v kontajneri na Railway. 12-dňový šprint s AI agentmi, priebežne overovaný automatickými kontrolami kvality (<a href="https://github.com/marcuspat/turbo-flow/blob/v5/foundations/devpods/tf-verify.sh">tf-verify</a>).
           <span class="stack">Stack: Medusa, Node.js, Redis, CMS, ERP, Docker-in-Docker, Linux, Railway</span><span class="stack">Ukážka frontendu: <a href="https://v0-amber-one-20.vercel.app/sk">v0-amber-one-20.vercel.app/sk</a></span></li>
         <li>•&nbsp;&nbsp;<b>Web pre firmu so solárnymi panelmi</b> – hotový, v režime preview. Statický HTML web s admin rozhraním, v ktorom AI agent (headless Claude Code) priebežne optimalizuje obsah pre SEO a AI vyhľadávače (GEO/AEO). Inšpirované konceptom <a href="https://isovision.ai/ai-front-door.html">AI Front Door</a>, po konzultácii s autorom RuvNet Brain.</li>
-        <li>•&nbsp;&nbsp;<b>Dochádzková platforma pre lesnícku firmu</b> – podľa metodiky SPARC (Attendance &amp; Fleet Management): dochádzka, vozový park, reporty.<span class="stack url">Príklad metodiky: <a href="https://github.com/marcuspat/turbo-flow/blob/v5/foundations/devpods/context/SPARC_Methodology_Example.md">github.com/<wbr>marcuspat/<wbr>turbo-flow/<wbr>blob/<wbr>v5/<wbr>foundations/<wbr>devpods/<wbr>context/<wbr>SPARC_Methodology_Example.md</a></span></li>
+        <li>•&nbsp;&nbsp;<b>Dochádzková platforma pre lesnícku firmu</b> – podľa metodiky SPARC:<span class="stack url"> <a href="https://github.com/marcuspat/turbo-flow/blob/v5/foundations/devpods/context/SPARC_Methodology_Example.md">github.com/<wbr>marcuspat/<wbr>turbo-flow/<wbr>blob/<wbr>v5/<wbr>foundations/<wbr>devpods/<wbr>context/<wbr>SPARC_Methodology_Example.md</a></span></li>
       </ul>
     </div>
   </section>
@@ -89,7 +89,7 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
 <div class="side">
   <section>
     <h2>Technické zručnosti</h2>
-    <div class="skill-g"><b>AI</b>Claude Code (aj headless), MCP servery, multi-model workflow (Claude, GLM / Z.ai), metodika SPARC</div>
+    <div class="skill-g"><b>AI</b>Claude Code (aj headless), MCP servery, multi-model workflow (Claude, GLM / Z.ai)</div>
     <div class="skill-g"><b>Jazyky</b>TypeScript, Bash / Shell, Rust, HTML/CSS</div>
     <div class="skill-g"><b>Vývoj a dáta</b>Node.js, Medusa, Redis, CMS, databázy, web scraping</div>
     <div class="skill-g"><b>DevOps a infraštruktúra</b>Docker, dev containers, Linux, tmux, Railway, git worktrees, npm/npx, cargo</div>
@@ -110,7 +110,7 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
     <div class="small row"><div>ŠK Zemplín Trebišov</div><div class="date">2024 – 2026</div></div>
     <div class="small row"><div>HK Tatran Prešov</div><div class="date">2023 – 2024</div></div>
     <div class="small row"><div>Kanada (aj basketbal)</div><div class="date">2022 – 2023</div></div>
-    <div class="small row"><div>HK Košice, mládež</div><div class="date">2014 – 2022</div></div>
+    <div class="small row"><div>HK Košice</div><div class="date">2014 – 2022</div></div>
   </section>
 
 </div>
