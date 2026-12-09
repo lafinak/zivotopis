@@ -12,7 +12,7 @@ h1 { font-family: "Bitter", serif; font-size: 30pt; font-weight: 700; letter-spa
 .role { font-size: 11.5pt; font-weight: 600; margin: 2.5mm 0 3mm; color: #333; }
 .contact { font-size: 9.4pt; line-height: 1.7; }
 .contact b { font-weight: 600; }
-.photo { width: 66mm; height: 48mm; object-fit: cover; border-radius: 2px; flex-shrink: 0; }
+.photo { width: 76mm; height: 52mm; object-fit: cover; border-radius: 2px; flex-shrink: 0; }
 .profile { font-size: 9.8pt; margin-top: 3mm; color: #333; }
 .cols { display: flex; gap: 8mm; }
 .main { flex: 1.5 1 0; min-width: 0; }
@@ -31,7 +31,7 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
 .skill-g b { display: block; font-size: 9pt; text-transform: uppercase; letter-spacing: 0.4pt; color: #555; font-weight: 700; margin-bottom: 0.5mm; }
 .row { display: flex; justify-content: space-between; gap: 2mm; }
 .date { color: #666; font-size: 8.5pt; white-space: nowrap; }
-.small { margin-bottom: 2.2mm; }
+.small { margin-bottom: 1.9mm; }
 .small div:first-child { font-weight: 600; }
 .nowrap { white-space: nowrap; }
 </style></head>
@@ -40,12 +40,12 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
   <img class="photo" src="foto_crop.jpg" alt="">
   <div class="htext">
     <h1>JÁN LAFKO</h1>
-    <div class="role">Vývojár – agentic AI, orchestrácia a automatizácia</div>
+    <div class="role">Vývojár – Agentic Engineering</div>
     <div class="contact">
       <b>lafkojan@gmail.com</b> · <b>+421 951 081 941</b> · Košice<br>
       <a href="https://github.com/lafinak">github.com/lafinak</a> · <a href="https://www.linkedin.com/in/jan-lafko-b7a7b8351">linkedin.com/in/jan-lafko-b7a7b8351</a>
     </div>
-    <p class="profile">V priebehu roka 2026 som prešiel od prvého agentického kontajnera k vlastným overovacím nástrojom, opravám v open source a nasadeným projektom. Pracujem s Claude Code, MCP, Dockerom a dev kontajnermi na Linuxe. Zameriavam sa na AI, orchestráciu agentov, automatizáciu a DevOps.</p>
+    <p class="profile">V priebehu roka 2026 som prešiel od prvého agentického kontajnera k vlastným overovacím nástrojom, opravám v open source a nasadeným projektom. Zameriavam sa na AI, orchestráciu agentov, automatizáciu a DevOps.</p>
   </div>
 </header>
 
@@ -57,14 +57,14 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
       <div class="item-h">Turbo Flow v4 – prispievateľ</div>
       <div class="item-sub">Open-source agentické vývojárske prostredie</div>
       <ul>
-        <li>•&nbsp;&nbsp;Vytvoril som a projektu daroval <b>tf-verify</b>: 220 kontrol v Bashi, ktoré overia celý agentický kontajner (nástroje, MCP servery, hooky, pamäť).<span class="stack url">tf-verify: <a href="https://github.com/marcuspat/turbo-flow/blob/fix/v4-scripts-verify/devpods/tf-verify.sh">github.com/<wbr>marcuspat/<wbr>turbo-flow/<wbr>blob/<wbr>fix/<wbr>v4‑scripts‑verify/<wbr>devpods/<wbr>tf‑verify.sh</a></span><span class="stack url">Štúdia: <a href="https://www.adventureonthewave.com/case-studies/jan-lafko">adventureonthewave.com/<wbr>case-studies/<wbr>jan-lafko</a></span></li>
+        <li>•&nbsp;&nbsp;Počas práce na e-shope GEMOR som vytvoril a projektu daroval <b>tf-verify</b>: 220 kontrol v Bashi, ktoré overia celý agentický kontajner (nástroje, MCP servery, hooky, pamäť).<span class="stack url">tf-verify: <a href="https://github.com/marcuspat/turbo-flow/blob/fix/v4-scripts-verify/devpods/tf-verify.sh">github.com/<wbr>marcuspat/<wbr>turbo-flow/<wbr>blob/<wbr>fix/<wbr>v4‑scripts‑verify/<wbr>devpods/<wbr>tf‑verify.sh</a></span><span class="stack url">Štúdia: <a href="https://www.adventureonthewave.com/case-studies/jan-lafko">adventureonthewave.com/<wbr>case-studies/<wbr>jan-lafko</a></span></li>
       </ul>
     </div>
     <div class="item">
       <div class="item-h">RuvNet Brain – code contributor</div>
       <div class="item-sub">Báza pre Claude Code · <a href="https://github.com/stuinfla/ruvnet-brain/blob/main/CONTRIBUTORS.md">github.com/stuinfla/ruvnet-brain</a></div>
       <ul>
-        <li>•&nbsp;&nbsp;Rozbehal som ho v Linux kontajneri pre svoje agentické prostredie: vystopoval som deadlock pri poškodenej cache (27 z 28 vlákien zaseknutých, analýza cez /proc), navrhol samoopravu s regresným testom a zistil, že oprava v onnxruntime-node nepokrývala fallback z natívnej verzie na WASM.</li>
+        <li>•&nbsp;&nbsp;Rozbehal som ho v izolovanom Linux kontajneri pre svoje agentické prostredie a opravil dve chyby v načítaní modelov: visenie bez siete (z nekonečného čakania na 710 ms) a deadlock pri poškodenej cache (27 z 28 vlákien, /proc) s regresným testom. Nahlásil som aj medzeru v oprave onnxruntime-node pri fallbacku na WASM (issues #27, #29, #31–#33).</li>
       </ul>
     </div>
     <div class="item">
@@ -79,30 +79,27 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
   </section>
 
 
-  <section>
-    <h2>Jazyky</h2>
-    <div>Slovenčina · Angličtina C1 · Nemčina B1</div>
-  </section>
+
 </div>
 
 <div class="side">
   <section>
     <h2>Technické zručnosti</h2>
-    <div class="skill-g"><b>AI</b>Claude Code (aj headless), MCP servery, multi-model workflow (Claude, GLM / Z.ai)</div>
+    <div class="skill-g"><b>AI</b>Claude Code (aj headless), MCP servery, multi-model workflow: reviewer ≠ builder (Claude, GLM / Z.ai)</div>
     <div class="skill-g"><b>Jazyky</b>TypeScript, Bash / Shell, Rust, HTML/CSS</div>
-    <div class="skill-g"><b>Vývoj a dáta</b>Node.js, Medusa, Redis, CMS, databázy, web scraping</div>
+    <div class="skill-g"><b>Vývoj a dáta</b>Node.js, Medusa, Redis, CMS, databázy</div>
     <div class="skill-g"><b>DevOps a infraštruktúra</b>Docker, dev containers, Linux, tmux, Railway, git worktrees, npm/npx, cargo</div>
     <div class="skill-g"><b>Spolupráca</b>Git/GitHub, open source</div>
   </section>
   <section>
     <h2>Vzdelanie</h2>
     <div class="small"><div>Bezpečnostný manažment</div><div>Vysoká škola bezpečnostného manažérstva v Košiciach · <span class="date">prebieha</span></div></div>
-    <div class="small"><div>Maturita – Notre Dame</div><div>Alberta, Kanada (výmenný pobyt)</div><div class="date">2022 – 2023</div></div>
+    <div class="small"><div>Maturita – Notre Dame, Alberta, Kanada</div><div>Výmenný pobyt · <span class="date">2022 – 2023</span></div></div>
     <div class="small"><div>Športová stredná škola, Košice</div></div>
   </section>
   <section>
     <h2>Certifikácie</h2>
-    <div class="small"><div>Claude Code – partnerský kurz</div><div>Claude Partner Network, <span class="nowrap">Creando Tu Matrix</span></div><div class="date">test absolvovaný</div></div>
+    <div class="small"><div>Claude Code – partnerský kurz</div><div>Claude Partner Network, <span class="nowrap">Creando Tu Matrix</span></div></div>
   </section>
   <section>
     <h2>Šport – hádzaná</h2>
@@ -110,6 +107,10 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
     <div class="small row"><div>HK Tatran Prešov</div><div class="date">2023 – 2024</div></div>
     <div class="small row"><div>Kanada (aj basketbal)</div><div class="date">2022 – 2023</div></div>
     <div class="small row"><div>HK Košice</div><div class="date">2014 – 2022</div></div>
+  </section>
+  <section>
+    <h2>Jazyky</h2>
+    <div>Slovenčina · Angličtina C1 · Nemčina B1</div>
   </section>
 
 </div>
