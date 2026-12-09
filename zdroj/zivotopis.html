@@ -64,13 +64,13 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
       <div class="item-h">RuvNet Brain – code contributor</div>
       <div class="item-sub">Báza pre Claude Code · <a href="https://github.com/stuinfla/ruvnet-brain/blob/main/CONTRIBUTORS.md">github.com/stuinfla/ruvnet-brain</a></div>
       <ul>
-        <li>•&nbsp;&nbsp;Rozbehal som ho v izolovanom Linux kontajneri pre svoje agentické prostredie a opravil chyby v načítaní modelov: z visenia bez siete na 710 ms a samooprava poškodeného ONNX modelu, na ktorom záložný režim onnxruntime cez WASM zamrzol proces, s regresným testom (issues #27, #29).</li>
+        <li>•&nbsp;&nbsp;Rozbehal som ho v izolovanom Linux kontajneri pre svoje agentické prostredie a opravil chyby v načítaní modelov: bez siete sa modely načítajú z lokálnej cache za 710 ms namiesto nekonečného čakania a poškodený ONNX model sa sám stiahne znova, takže záložný režim onnxruntime cez WASM už proces nezamrzne. Pridal som regresný test (issues #27, #29).</li>
       </ul>
     </div>
     <div class="item">
       <div class="item-h">Webové stránky a aplikácie pre malé firmy</div>
       <ul>
-        <li>•&nbsp;&nbsp;<b>GEMOR Fashion s.r.o.</b> (pracovné odevy GORE-TEX) – zámerne komplexný e-shop: Medusa backend v kontajneri na Railway, storefront na Verceli, Payload CMS a integrácia na ERP Helios (produkty, sklad, objednávky). 12-dňový šprint s AI agentmi: úlohy v Beads, git tag na konci každého dňa, automatické kontroly cez <a href="https://github.com/marcuspat/turbo-flow/blob/v5/foundations/devpods/tf-verify.sh">tf-verify</a>.
+        <li>•&nbsp;&nbsp;<b>GEMOR Fashion s.r.o.</b> (pracovné odevy GORE-TEX) – zámerne komplexný e-shop: Medusa backend v kontajneri na Railway, storefront na Verceli, Payload CMS a integrácia na ERP Helios (produkty, sklad, objednávky). 12-dňový šprint s AI agentmi: úlohy v Beads, git tag na konci každého dňa, automatické kontroly cez <a href="https://github.com/marcuspat/turbo-flow/blob/fix/v4-scripts-verify/devpods/tf-verify.sh">tf-verify</a>.
           <span class="stack">Stack: Medusa, Redis, Payload CMS, Helios ERP, Docker‑in‑Docker, Railway, Vercel</span><span class="stack">Ukážka frontendu: <a href="https://v0-amber-one-20.vercel.app/sk">v0-amber-one-20.vercel.app/sk</a></span></li>
         <li>•&nbsp;&nbsp;<b>Web pre firmu so solárnymi panelmi</b> – hotový, v režime preview. Statický HTML web s admin rozhraním, v ktorom AI agent (headless Claude Code) priebežne optimalizuje obsah pre SEO a AI vyhľadávače (GEO/AEO). Inšpirované konceptom <a href="https://isovision.ai/ai-front-door.html">AI Front Door</a>, po konzultácii s autorom RuvNet Brain.</li>
         <li>•&nbsp;&nbsp;<b>Dochádzková platforma pre lesnícku firmu</b> – podľa metodiky SPARC:<span class="stack url"> <a href="https://github.com/marcuspat/turbo-flow/blob/v5/foundations/devpods/context/SPARC_Methodology_Example.md">github.com/<wbr>marcuspat/<wbr>turbo-flow/<wbr>blob/<wbr>v5/<wbr>foundations/<wbr>devpods/<wbr>context/<wbr>SPARC_Methodology_Example.md</a></span></li>
@@ -88,7 +88,7 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
     <h2>Technické zručnosti</h2>
     <div class="skill-g"><b>AI</b>Claude Code (aj headless), MCP servery, multi-model workflow: reviewer ≠ builder (Claude, GLM / Z.ai)</div>
     <div class="skill-g"><b>Jazyky</b>TypeScript, Bash / Shell, Rust, HTML/CSS</div>
-    <div class="skill-g"><b>Vývoj a dáta</b>Node.js, Medusa, Redis, Payload CMS, databázy</div>
+    <div class="skill-g"><b>Vývoj a dáta</b>Node.js, Medusa, Redis, Payload CMS, PostgreSQL, Dolt</div>
     <div class="skill-g"><b>DevOps a infraštruktúra</b>Docker, dev containers, Linux, tmux, Railway, git worktrees, npm/npx, cargo</div>
     <div class="skill-g"><b>Spolupráca</b>Git/GitHub, open source,<br>Beads (issue tracking v gite)</div>
   </section>
