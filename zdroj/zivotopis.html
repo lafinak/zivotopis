@@ -4,7 +4,7 @@
 <style>
 @page { size: A4; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: "Inter", sans-serif; font-feature-settings: "cv08" 1; color: #1a1a1a; font-size: 9.6pt; line-height: 1.42; width: 210mm; height: 297mm; padding: 14mm 14mm 12mm; }
+body { font-family: "Inter", sans-serif; font-feature-settings: "cv08" 1; color: #1a1a1a; font-size: 9.6pt; line-height: 1.42; width: 210mm; height: 297mm; padding: 11mm 14mm 8mm; }
 a { color: #1a1a1a; text-decoration: none; border-bottom: 1px solid #bbb; }
 header { display: flex; align-items: flex-start; gap: 8mm; margin-bottom: 5mm; padding-bottom: 5mm; border-bottom: 1px solid #ccc; }
 header .htext { flex: 1; }
@@ -15,10 +15,10 @@ h1 { font-family: "Bitter", serif; font-size: 30pt; font-weight: 700; letter-spa
 .photo { width: 66mm; height: 48mm; object-fit: cover; border-radius: 2px; flex-shrink: 0; }
 .profile { font-size: 9.8pt; margin-top: 3mm; color: #333; }
 .cols { display: flex; gap: 8mm; }
-.main { flex: 1.5; }
-.side { flex: 1.12; border-left: 1px solid #ccc; padding-left: 7mm; }
+.main { flex: 1.5 1 0; min-width: 0; }
+.side { flex: 1.12 1 0; min-width: 0; border-left: 1px solid #ccc; padding-left: 7mm; }
 h2 { font-size: 11pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6pt; margin: 0 0 2.5mm; padding-bottom: 1.2mm; border-bottom: 2px solid #1a1a1a; display: inline-block; }
-section { margin-bottom: 5.5mm; }
+section { margin-bottom: 5mm; }
 .item { margin-bottom: 3.4mm; }
 .item-h { font-weight: 700; font-size: 10pt; }
 .item-sub { color: #555; font-size: 8.8pt; margin-bottom: 1mm; }
@@ -40,12 +40,12 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
   <img class="photo" src="foto_crop.jpg" alt="">
   <div class="htext">
     <h1>JÁN LAFKO</h1>
-    <div class="role">Vývojár – agentic AI a automatizácia</div>
+    <div class="role">Vývojár – agentic AI, orchestrácia a automatizácia</div>
     <div class="contact">
-      <b>lafkojan@gmail.com</b> · <b>+421 905 866 741</b> · Košice<br>
+      <b>lafkojan@gmail.com</b> · <b>+421 951 081 941</b> · Košice<br>
       <a href="https://github.com/lafinak">github.com/lafinak</a> · <a href="https://www.linkedin.com/in/jan-lafko-b7a7b8351">linkedin.com/in/jan-lafko-b7a7b8351</a>
     </div>
-    <p class="profile">V priebehu roka 2026 som prešiel od prvého agentického kontajnera k vlastným overovacím nástrojom, opravám v open source a nasadeným projektom. Pracujem s Claude Code, MCP servermi, Dockerom a dev kontajnermi na Linuxe. Zameriavam sa na AI automatizáciu a DevOps.</p>
+    <p class="profile">V priebehu roka 2026 som prešiel od prvého agentického kontajnera k vlastným overovacím nástrojom, opravám v open source a nasadeným projektom. Pracujem s Claude Code, MCP, Dockerom a dev kontajnermi na Linuxe. Zameriavam sa na AI, orchestráciu agentov, automatizáciu a DevOps.</p>
   </div>
 </header>
 
@@ -55,24 +55,23 @@ li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
     <h2>Projekty a skúsenosti v IT (2026)</h2>
     <div class="item">
       <div class="item-h">Turbo Flow v4 – prispievateľ</div>
-      <div class="item-sub">Agentické prostredie · <a href="https://github.com/marcuspat/turbo-flow">github.com/marcuspat/turbo-flow</a></div>
+      <div class="item-sub">Open-source agentické vývojárske prostredie</div>
       <ul>
-        <li>•&nbsp;&nbsp;Vytvoril som a projektu daroval <a href="https://github.com/marcuspat/turbo-flow/blob/fix/v4-scripts-verify/devpods/tf-verify.sh"><b>tf-verify</b></a>: 220 kontrol v Bashi, ktoré overia celý agentický kontajner (nástroje, MCP servery, hooky, pamäť). <a href="https://www.adventureonthewave.com/case-studies/jan-lafko">Prípadová štúdia</a></li>
+        <li>•&nbsp;&nbsp;Vytvoril som a projektu daroval <b>tf-verify</b>: 220 kontrol v Bashi, ktoré overia celý agentický kontajner (nástroje, MCP servery, hooky, pamäť).<span class="stack url">tf-verify: <a href="https://github.com/marcuspat/turbo-flow/blob/fix/v4-scripts-verify/devpods/tf-verify.sh">github.com/<wbr>marcuspat/<wbr>turbo-flow/<wbr>blob/<wbr>fix/<wbr>v4‑scripts‑verify/<wbr>devpods/<wbr>tf‑verify.sh</a></span><span class="stack url">Štúdia: <a href="https://www.adventureonthewave.com/case-studies/jan-lafko">adventureonthewave.com/<wbr>case-studies/<wbr>jan-lafko</a></span></li>
       </ul>
     </div>
     <div class="item">
       <div class="item-h">RuvNet Brain – code contributor</div>
       <div class="item-sub">Báza pre Claude Code · <a href="https://github.com/stuinfla/ruvnet-brain/blob/main/CONTRIBUTORS.md">github.com/stuinfla/ruvnet-brain</a></div>
       <ul>
-        <li>•&nbsp;&nbsp;Rozbehal som ho v Linux kontajneri pre svoje agentické prostredie. Pritom som vystopoval deadlock pri poškodenej cache (27 z 28 vlákien zaseknutých, analýza cez /proc), navrhol samoopravu a napísal regresný test.</li>
-        <li>•&nbsp;&nbsp;Zistil som, že oprava v onnxruntime-node nepokrývala fallback z natívnej verzie na WASM, a našiel medzery vo vyhľadávaní search_ruvnet.</li>
+        <li>•&nbsp;&nbsp;Rozbehal som ho v Linux kontajneri pre svoje agentické prostredie: vystopoval som deadlock pri poškodenej cache (27 z 28 vlákien zaseknutých, analýza cez /proc), navrhol samoopravu s regresným testom a zistil, že oprava v onnxruntime-node nepokrývala fallback z natívnej verzie na WASM.</li>
       </ul>
     </div>
     <div class="item">
       <div class="item-h">Webové stránky a aplikácie pre malé firmy</div>
       <ul>
         <li>•&nbsp;&nbsp;<b>GEMOR Fashion s.r.o.</b> (pracovné odevy GORE-TEX) – zámerne komplexný e-shop: Medusa backend, Redis, CMS a integrácia na vlastné ERP firmy. Celé prostredie nasadené v kontajneri na Railway. 12-dňový šprint s AI agentmi, priebežne overovaný automatickými kontrolami kvality (<a href="https://github.com/marcuspat/turbo-flow/blob/v5/foundations/devpods/tf-verify.sh">tf-verify</a>).
-          <span class="stack">Stack: Medusa, Node.js, Redis, CMS, ERP, Docker-in-Docker, Linux, Railway</span><span class="stack">Ukážka frontendu: <a href="https://v0-amber-one-20.vercel.app/sk">v0-amber-one-20.vercel.app/sk</a></span></li>
+          <span class="stack">Stack: Medusa, Redis, CMS, ERP, Docker-in-Docker, Railway</span><span class="stack">Ukážka frontendu: <a href="https://v0-amber-one-20.vercel.app/sk">v0-amber-one-20.vercel.app/sk</a></span></li>
         <li>•&nbsp;&nbsp;<b>Web pre firmu so solárnymi panelmi</b> – hotový, v režime preview. Statický HTML web s admin rozhraním, v ktorom AI agent (headless Claude Code) priebežne optimalizuje obsah pre SEO a AI vyhľadávače (GEO/AEO). Inšpirované konceptom <a href="https://isovision.ai/ai-front-door.html">AI Front Door</a>, po konzultácii s autorom RuvNet Brain.</li>
         <li>•&nbsp;&nbsp;<b>Dochádzková platforma pre lesnícku firmu</b> – podľa metodiky SPARC:<span class="stack url"> <a href="https://github.com/marcuspat/turbo-flow/blob/v5/foundations/devpods/context/SPARC_Methodology_Example.md">github.com/<wbr>marcuspat/<wbr>turbo-flow/<wbr>blob/<wbr>v5/<wbr>foundations/<wbr>devpods/<wbr>context/<wbr>SPARC_Methodology_Example.md</a></span></li>
       </ul>
