@@ -2,14 +2,16 @@
 
 Vývojár – agentic AI a automatizácia · Košice
 
-**[Stiahnuť životopis (PDF)](Zivotopis_Jan_Lafko_IT.pdf)**
+**[Stiahnuť životopis (PDF, SK)](Zivotopis_Jan_Lafko_IT.pdf)** · **[Download CV (PDF, EN)](CV_Jan_Lafko_EN.pdf)**
 
 ## Obsah repozitára
 
 | Súbor | Popis |
 | --- | --- |
-| `Zivotopis_Jan_Lafko_IT.pdf` | Aktuálny životopis na jednu stranu A4 |
-| `zdroj/zivotopis.html` | Zdrojový HTML súbor, z ktorého sa PDF generuje |
+| `Zivotopis_Jan_Lafko_IT.pdf` | Aktuálny životopis na jednu stranu A4 (slovensky) |
+| `CV_Jan_Lafko_EN.pdf` | Anglická verzia životopisu |
+| `zdroj/zivotopis.html` | Zdrojový HTML súbor slovenskej verzie |
+| `zdroj/cv_en.html` | Zdrojový HTML súbor anglickej verzie |
 | `zdroj/foto_crop.jpg` | Fotka použitá v životopise |
 
 ## Ako vygenerovať PDF zo zdroja

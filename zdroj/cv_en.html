@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>CV – Ján Lafko</title>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Inter", sans-serif; font-feature-settings: "cv08" 1; color: #1a1a1a; font-size: 9.6pt; line-height: 1.42; width: 210mm; height: 297mm; padding: 11mm 14mm 8mm; }
+a { color: #1a1a1a; text-decoration: none; border-bottom: 1px solid #bbb; }
+header { display: flex; align-items: flex-start; gap: 8mm; margin-bottom: 5mm; padding-bottom: 5mm; border-bottom: 1px solid #ccc; }
+header .htext { flex: 1; }
+h1 { font-family: "Bitter", serif; font-size: 30pt; font-weight: 700; letter-spacing: 0; line-height: 1; color: #1f2d3d; }
+.role { font-size: 11.5pt; font-weight: 600; margin: 2.5mm 0 3mm; color: #333; }
+.contact { font-size: 9.4pt; line-height: 1.7; }
+.contact b { font-weight: 600; }
+.photo { width: 76mm; height: 50mm; object-fit: cover; border-radius: 2px; flex-shrink: 0; }
+.profile { font-size: 9.8pt; margin-top: 3mm; color: #333; }
+.cols { display: flex; gap: 8mm; }
+.main { flex: 1.5 1 0; min-width: 0; }
+.side { flex: 1.12 1 0; min-width: 0; border-left: 1px solid #ccc; padding-left: 7mm; }
+h2 { font-size: 11pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6pt; margin: 0 0 2.5mm; padding-bottom: 1.2mm; border-bottom: 2px solid #1a1a1a; display: inline-block; }
+section { margin-bottom: 5mm; }
+.item { margin-bottom: 3.4mm; }
+.item-h { font-weight: 700; font-size: 10pt; }
+.item-sub { color: #555; font-size: 8.8pt; margin-bottom: 1mm; }
+ul { padding-left: 0; list-style: none; }
+li { margin-bottom: 1.2mm; padding-left: 3.5mm; text-indent: -3.5mm; }
+.stack { text-indent: 0; }
+
+.stack { display: block; color: #555; font-size: 8.8pt; margin-top: 0.4mm; }
+.skill-g { margin-bottom: 2.4mm; }
+.skill-g b { display: block; font-size: 9pt; text-transform: uppercase; letter-spacing: 0.4pt; color: #555; font-weight: 700; margin-bottom: 0.5mm; }
+.row { display: flex; justify-content: space-between; gap: 2mm; }
+.date { color: #666; font-size: 8.5pt; white-space: nowrap; }
+.small { margin-bottom: 1.9mm; }
+.small div:first-child { font-weight: 600; }
+.nowrap { white-space: nowrap; }
+</style></head>
+<body>
+<header>
+  <img class="photo" src="foto_crop.jpg" alt="">
+  <div class="htext">
+    <h1>JÁN LAFKO</h1>
+    <div class="role">Developer – Agentic Engineering</div>
+    <div class="contact">
+      <b>lafkojan@gmail.com</b> · <b>+421 951 081 941</b> · Košice<br>
+      <a href="https://github.com/lafinak">github.com/lafinak</a> · <a href="https://www.linkedin.com/in/jan-lafko-b7a7b8351">linkedin.com/in/jan-lafko-b7a7b8351</a>
+    </div>
+    <p class="profile">In 2026 I went from my first agentic container to my own verification tooling, fixes in open source and deployed projects. I focus on AI, agent orchestration, automation and DevOps.</p>
+  </div>
+</header>
+
+<div class="cols">
+<div class="main">
+  <section>
+    <h2>IT projects and experience (2026)</h2>
+    <div class="item">
+      <div class="item-h">Turbo Flow v4 – contributor</div>
+      <div class="item-sub">Open-source agentic development environment</div>
+      <ul>
+        <li>•&nbsp;&nbsp;While building the GEMOR e-shop I created <b>tf-verify</b>, which became part of Turbo Flow: 200+ checks in 56 gates that verify the whole agentic container (tools, MCP servers, hooks, memory) and the deployed state of the project after every day.<span class="stack url">tf-verify: <a href="https://github.com/marcuspat/turbo-flow/blob/fix/v4-scripts-verify/devpods/tf-verify.sh">github.com/<wbr>marcuspat/<wbr>turbo-flow/<wbr>blob/<wbr>fix/<wbr>v4‑scripts‑verify/<wbr>devpods/<wbr>tf‑verify.sh</a></span><span class="stack url">Case study: <a href="https://www.adventureonthewave.com/case-studies/jan-lafko">adventureonthewave.com/<wbr>case-studies/<wbr>jan-lafko</a></span></li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item-h">RuvNet Brain – code contributor</div>
+      <div class="item-sub">Knowledge base for Claude Code · <a href="https://github.com/stuinfla/ruvnet-brain/blob/main/CONTRIBUTORS.md">github.com/stuinfla/ruvnet‑brain</a></div>
+      <ul>
+        <li>•&nbsp;&nbsp;Got it running in an isolated Linux container for my agentic environment and fixed model-loading bugs: without network, models now load from the local cache in 710 ms instead of hanging forever, and a corrupted ONNX model re-downloads itself, so onnxruntime's WASM fallback no longer freezes the process. Added a regression test (issues #27, #29).</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item-h">Websites and apps for small businesses</div>
+      <ul>
+        <li>•&nbsp;&nbsp;<b>GEMOR Fashion s.r.o.</b> (GORE-TEX workwear) – a deliberately complex e-shop: Medusa backend in a container on Railway, storefront on Vercel, Payload CMS and Helios ERP integration (products, stock, orders). 12‑day sprint with AI agents: tasks in Beads, a git tag at the end of every day, automated checks via <a href="https://github.com/marcuspat/turbo-flow/blob/fix/v4-scripts-verify/devpods/tf-verify.sh">tf-verify</a>.
+          <span class="stack">Stack: Medusa, Redis, Payload CMS, Helios ERP, Docker‑in‑Docker, Railway, Vercel</span><span class="stack">Frontend preview: <a href="https://v0-amber-one-20.vercel.app/sk">v0-amber-one-20.vercel.app/sk</a></span></li>
+        <li>•&nbsp;&nbsp;<b>Solar panel company website</b> – finished, in preview. Static HTML site with an admin where an AI agent (headless Claude Code) keeps optimizing content for SEO and AI search (GEO/AEO). Inspired by the <a href="https://isovision.ai/ai-front-door.html">AI Front Door</a> concept, on the advice of the RuvNet Brain author.</li>
+        <li>•&nbsp;&nbsp;<b>Attendance platform for a forestry company</b> – built with the SPARC methodology:<span class="stack url"> <a href="https://github.com/marcuspat/turbo-flow/blob/v5/foundations/devpods/context/SPARC_Methodology_Example.md">github.com/<wbr>marcuspat/<wbr>turbo-flow/<wbr>blob/<wbr>v5/<wbr>foundations/<wbr>devpods/<wbr>context/<wbr>SPARC_Methodology_Example.md</a></span></li>
+      </ul>
+    </div>
+  </section>
+
+
+
+
+</div>
+
+<div class="side">
+  <section>
+    <h2>Technical skills</h2>
+    <div class="skill-g"><b>AI</b>Claude Code (incl. headless), MCP servers, multi-model workflow: reviewer ≠ builder (Claude, GLM / Z.ai)</div>
+    <div class="skill-g"><b>Languages</b>TypeScript, Bash / Shell, Rust, HTML/CSS</div>
+    <div class="skill-g"><b>Development & data</b>Node.js, Medusa, Redis, Payload CMS, PostgreSQL, Dolt</div>
+    <div class="skill-g"><b>DevOps & infrastructure</b>Docker, dev containers, Linux, tmux, Railway, git worktrees, npm/npx, cargo</div>
+    <div class="skill-g"><b>Collaboration</b>Git/GitHub, open source,<br>Beads (git-based issue tracking)</div>
+  </section>
+  <section>
+    <h2>Education & certifications</h2>
+    <div class="small"><div>Security Management</div><div>University of Security Management in Košice · <span class="date">ongoing</span></div></div>
+    <div class="small"><div>High school diploma – Notre Dame, Canada</div><div>Alberta, exchange year · <span class="date">2022 – 2023</span></div></div>
+    <div class="small"><div>Sports high school, Košice</div></div>
+    <div class="small"><div>Claude Code – partner course</div><div>Claude Partner Network, <span class="nowrap">Creando Tu Matrix</span></div></div>
+  </section>
+
+  <section>
+    <h2>Sport – handball</h2>
+    <div class="small row"><div>ŠK Zemplín Trebišov</div><div class="date">2024 – 2026</div></div>
+    <div class="small row"><div>HK Tatran Prešov</div><div class="date">2023 – 2024</div></div>
+    <div class="small row"><div>Canada (also basketball)</div><div class="date">2022 – 2023</div></div>
+    <div class="small row"><div>HK Košice</div><div class="date">2014 – 2022</div></div>
+  </section>
+  <section>
+    <h2>Languages</h2>
+    <div>Slovak (native) · English C1 · German B1</div>
+  </section>
+
+
+</div>
+</div>
+</body></html>
